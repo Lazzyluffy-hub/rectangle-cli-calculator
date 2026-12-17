@@ -16,14 +16,14 @@ public class InputUtils {
             try {
             	 // Пытаемся перевести строку в число
                 double value = Double.parseDouble(input);
-                // Проверяем, что оно больше нуля
+                // Проверяем что оно больше нуля
                 if (value <= 0) {
                     System.out.println("Ошибка: значение должно быть > 0.");
                     continue;
                 }
                 return value;
             } catch (NumberFormatException e) {
-            	// Сюда мы попадаем, если Double.parseDouble не смог перевести строку
+           
                 System.out.println("Ошибка: введите корректное число.");
             }
         }
