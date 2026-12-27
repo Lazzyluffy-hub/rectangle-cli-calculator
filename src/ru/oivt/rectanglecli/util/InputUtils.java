@@ -5,18 +5,16 @@ import java.util.Scanner;
 public class InputUtils {
 
     private InputUtils() {
-        // Запрещаем создание экземпляров
     }
 
     public static double readPositiveDouble(Scanner sc, String prompt) {
         while (true) {
             System.out.print(prompt);
-            String input = sc.nextLine().trim();// Читаем строку и убираем пробелы по краям
+            String input = sc.nextLine().trim();
             
             try {
-            	 // Пытаемся перевести строку в число
                 double value = Double.parseDouble(input);
-                // Проверяем что оно больше нуля
+   
                 if (value <= 0) {
                     System.out.println("Ошибка: значение должно быть > 0.");
                     continue;
